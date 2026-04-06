@@ -1,0 +1,14 @@
+/* theme.css - 主题定制（主色、辅助色） */
+.theme-light {
+  --background-color: #ffffff;
+  --text-color: #333333;
+  --component-bg-color: #f8f9fa;
+  --component-text-color: #333333;
+}
+
+.theme-dark {
+  --background-color: #333333;
+  --text-color: #ffffff;
+  --component-bg-color: #444444;
+  --component-text-color: #ffffff;
+}
