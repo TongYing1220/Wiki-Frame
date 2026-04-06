@@ -1,0 +1,13 @@
+{
+  "files": {
+    "main.css": "/Wiki-Frame/static/css/main.d84b1b82.css",
+    "main.js": "/Wiki-Frame/static/js/main.f8b5b975.js",
+    "index.html": "/Wiki-Frame/index.html",
+    "main.d84b1b82.css.map": "/Wiki-Frame/static/css/main.d84b1b82.css.map",
+    "main.f8b5b975.js.map": "/Wiki-Frame/static/js/main.f8b5b975.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.d84b1b82.css",
+    "static/js/main.f8b5b975.js"
+  ]
+}
