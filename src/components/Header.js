@@ -1,5 +1,5 @@
 import React, { useState } from 'react';
-import BackToTop from './BackToTop';
+import { Link } from 'react-router-dom';
 
 const Header = () => {
   const [menuOpen, setMenuOpen] = useState(false);
@@ -21,20 +21,23 @@ const Header = () => {
         <ul style={{
           listStyle: 'none',
           margin: 0,
-          padding: 0
+          padding: 0,
+          display: 'flex',
+          gap: '18px',
+          flexWrap: 'wrap'
         }}>
-          <li><a href="/" style={{ textDecoration: 'none', color: 'inherit' }}>Home</a></li>
-          <li><a href="/about" style={{ textDecoration: 'none', color: 'inherit' }}>About</a></li>
-          <li><a href="/project" style={{ textDecoration: 'none', color: 'inherit' }}>Project</a></li>
-          <li><a href="/design" style={{ textDecoration: 'none', color: 'inherit' }}>Design</a></li>
-          <li><a href="/model" style={{ textDecoration: 'none', color: 'inherit' }}>Model</a></li>
-          <li><a href="/results" style={{ textDecoration: 'none', color: 'inherit' }}>Results</a></li>
-          <li><a href="/parts" style={{ textDecoration: 'none', color: 'inherit' }}>Parts</a></li>
-          <li><a href="/safety" style={{ textDecoration: 'none', color: 'inherit' }}>Safety</a></li>
-          <li><a href="/human-practice" style={{ textDecoration: 'none', color: 'inherit' }}>Human Practice</a></li>
-          <li><a href="/collaborations" style={{ textDecoration: 'none', color: 'inherit' }}>Collaborations</a></li>
-          <li><a href="/notebook" style={{ textDecoration: 'none', color: 'inherit' }}>Notebook</a></li>
-          <li><a href="/awards" style={{ textDecoration: 'none', color: 'inherit' }}>Awards</a></li>
+          <li><Link to="/" style={{ textDecoration: 'none', color: 'inherit' }}>Home</Link></li>
+          <li><Link to="/about" style={{ textDecoration: 'none', color: 'inherit' }}>About</Link></li>
+          <li><Link to="/project" style={{ textDecoration: 'none', color: 'inherit' }}>Project</Link></li>
+          <li><Link to="/design" style={{ textDecoration: 'none', color: 'inherit' }}>Design</Link></li>
+          <li><Link to="/model" style={{ textDecoration: 'none', color: 'inherit' }}>Model</Link></li>
+          <li><Link to="/results" style={{ textDecoration: 'none', color: 'inherit' }}>Results</Link></li>
+          <li><Link to="/parts" style={{ textDecoration: 'none', color: 'inherit' }}>Parts</Link></li>
+          <li><Link to="/safety" style={{ textDecoration: 'none', color: 'inherit' }}>Safety</Link></li>
+          <li><Link to="/human-practice" style={{ textDecoration: 'none', color: 'inherit' }}>Human Practice</Link></li>
+          <li><Link to="/collaborations" style={{ textDecoration: 'none', color: 'inherit' }}>Collaborations</Link></li>
+          <li><Link to="/notebook" style={{ textDecoration: 'none', color: 'inherit' }}>Notebook</Link></li>
+          <li><Link to="/awards" style={{ textDecoration: 'none', color: 'inherit' }}>Awards</Link></li>
         </ul>
       </nav>
       <div style={{ display: 'flex', alignItems: 'center', gap: '10px' }}>
@@ -48,7 +51,6 @@ const Header = () => {
         }}>
           ☰
         </button>
-        <BackToTop />
       </div>
     </header>
   );

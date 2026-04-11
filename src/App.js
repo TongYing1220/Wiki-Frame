@@ -2,6 +2,7 @@ import React, { useState, useEffect } from 'react';
 import { HashRouter as Router, Routes, Route } from 'react-router-dom';
 import Header from './components/Header';
 import Footer from './components/Footer';
+import BackToTop from './components/BackToTop';
 import Home from './pages/Home';
 import About from './pages/About';
 import Project from './pages/Project';
@@ -50,21 +51,12 @@ function App() {
         </Routes>
       </div>
       <Footer />
-      <button onClick={toggleDarkMode} style={{
-        position: 'fixed',
-        bottom: '20px',
-        right: '20px',
-        padding: '10px 15px',
-        backgroundColor: 'var(--primary-color)',
-        color: 'white',
-        border: 'none',
-        borderRadius: '50px',
-        cursor: 'pointer',
-        boxShadow: '0 2px 10px rgba(0,0,0,0.2)',
-        zIndex: 1001
-      }}>
-        {isDarkMode ? '☀️' : '🌙'}
-      </button>
+      <div className="floating-action-buttons">
+        <BackToTop />
+        <button type="button" onClick={toggleDarkMode} className="floating-action-button">
+          {isDarkMode ? '☀️' : '🌙'}
+        </button>
+      </div>
     </Router>
   );
 }

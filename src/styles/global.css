@@ -69,7 +69,36 @@ nav ul {
     --font-size-base: 18px;
   }
 }
+.floating-action-buttons {
+  position: fixed;
+  right: 20px;
+  bottom: 20px;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-end;
+  gap: 14px;
+  z-index: 1001;
+}
 
+.floating-action-button {
+  padding: 10px 16px;
+  border-radius: 999px;
+  border: none;
+  cursor: pointer;
+  background: var(--button-color);
+  color: var(--button-text-color);
+  font-weight: 700;
+  box-shadow: 0 12px 24px rgba(0, 0, 0, 0.18);
+  transition: transform 0.2s ease, box-shadow 0.2s ease, opacity 0.2s ease;
+}
+
+.floating-action-button:hover {
+  transform: translateY(-2px);
+}
+
+.back-to-top {
+  display: block;
+}
 /* PC适配：>1024px */
 @media (min-width: 1025px) {
   nav ul {
